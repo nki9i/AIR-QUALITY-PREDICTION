@@ -1,0 +1,13 @@
+streamlit==1.42.2
+geocoder==1.38.1
+pandas
+numpy
+matplotlib
+Pillow
+streamlit-geolocation
+pydeck
+tqdm
+scikit-learn
+torch
+torchvision
+wandb
